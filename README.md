@@ -68,7 +68,9 @@ Make server more fun, and more useful plugins for adm.
     * 封鎖有 VAC/遊戲封禁/社群封禁/交易封禁 的不良玩家進入伺服器
 * <b>[entity_limit_logger](/entity_limit_logger)</b>: Analyse and logs entity classes delta when the total number of entities on the map exceeds a pre-prefined maximum
     * 產生文件記錄地圖當前所有實體的資訊與總數量，協助查找實體太多導致崩潰的原因
-    
+* <b>[savechat](/savechat)</b>: Records player chat messages and commands to a file
+    * 紀錄玩家的聊天紀錄與指令到文件裡
+
 # CSS-Plugins
 > Apply to Counter-Strike: Source
 > <br/>適用於絕對武力：次世代
@@ -79,8 +81,6 @@ Make server more fun, and more useful plugins for adm.
     * 傳送玩家到其他玩家身上或準心上
 * <b>[css_respawn_player](/css_respawn_player)</b>: Allows players to be respawned at one's crosshair.
     * 復活死亡的玩家並傳送
-* <b>[css_savechat_command](/css_savechat_command)</b>: Records player chat messages and commands to a file
-    * 紀錄玩家的聊天紀錄與指令到文件裡
 
 # NMRIH-Plugins
 > Apply to No More Rooms In Hell
